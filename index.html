@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cámara Roja - Agencia de Marketing Digital Creativo</title>
+    <!-- Carga de Tailwind CSS --><script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuración de Fuente y Colores de Marca --><style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAFAFA; /* Gris claro suave */
+        }
+        /* Definición de colores de marca para Tailwind */
+        .color-rojo-cr { background-color: #D62828; }
+        .texto-rojo-cr { color: #D62828; }
+        .borde-rojo-cr { border-color: #D62828; }
+        .bg-negro-cr { background-color: #1A1A1A; }
+    </style>
+    <!-- Lucide Icons para los elementos visuales --><script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="antialiased">
+
+    <!-- Sección de Navegación --><header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <!-- Logo de la Marca (Ahora apuntando a camararoja.svg) --><div class="flex items-center space-x-2">
+                <!-- Se asume que 'camararoja.svg' está en la misma carpeta que 'index.html' -->
+                <img src="camararoja.svg" alt="Logo de Cámara Roja" class="h-10 w-auto">
+            </div>
+            
+            <!-- Botón de Contacto (Visible en móvil y escritorio) --><a href="#contacto" class="color-rojo-cr text-white font-semibold py-2 px-4 rounded-xl shadow-lg hover:shadow-xl transition duration-300 transform hover:scale-105">
+                ¡Empecemos Hoy!
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero --><section class="color-rojo-cr text-white pt-16 pb-20 sm:pt-24 sm:pb-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <p class="text-xl font-medium mb-3">Agencia de Marketing Digital</p>
+                <h1 class="text-5xl sm:text-7xl font-extrabold mb-6 leading-tight">
+                    Impulsa tu marca con <span class="text-black inline-block px-2 rounded-xl">Creatividad</span> y <span class="text-black inline-block px-2 rounded-xl">Estrategia</span>
+                </h1>
+                <p class="text-xl sm:text-2xl font-light max-w-3xl mx-auto mb-10">
+                    Gestionamos contenido creativo que dan vida digital a tu PYME. <br class="hidden sm:inline">Tu negocio será visto y recordado.
+                </p>
+                <!-- CTA Principal --><a href="#contacto" class="inline-flex items-center bg-negro-cr text-white text-xl font-bold py-4 px-10 rounded-full shadow-2xl hover:bg-gray-800 transition duration-300 transform hover:scale-105">
+                    Hablemos de tu próximo contenido
+                    <i data-lucide="arrow-right" class="w-6 h-6 ml-3"></i>
+                </a>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios (Nuestros Servicios) --><section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-center mb-16 bg-clip-text text-transparent bg-gradient-to-r from-red-600 to-gray-900">
+                    Soluciones Digitales 360° para tu Negocio
+                </h2>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    
+                    <!-- Tarjeta de Servicio 1: Gestión de Redes Sociales --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="share-2" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Gestión de Redes Sociales</h3>
+                        <p class="text-gray-600">Estrategia, planificación y ejecución completa para crecer tu comunidad e incrementar el engagement.</p>
+                    </div>
+
+                    <!-- Tarjeta de Servicio 2: Campañas Publicitarias --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="trending-up" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Campañas Publicitarias (Ads)</h3>
+                        <p class="text-gray-600">Diseñamos y optimizamos anuncios efectivos en Meta y Google para alcanzar tu público objetivo y generar conversiones.</p>
+                    </div>
+
+                    <!-- Tarjeta de Servicio 3: Diseño de Contenido Visual --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="palette" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Diseño Gráfico y Visual</h3>
+                        <p class="text-gray-600">Contenido impactante: carruseles, reels educativos y piezas gráficas que detienen el scroll.</p>
+                    </div>
+
+                    <!-- Tarjeta de Servicio 4: Branding e Identidad --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="sparkles" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Branding e Identidad</h3>
+                        <p class="text-gray-600">Construimos la voz, el tono y la imagen que harán que tu marca resuene y se diferencie en el mercado.</p>
+                    </div>
+                    
+                    <!-- Tarjeta de Servicio 5: Fotografía Comercial --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="camera" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Fotografía Comercial</h3>
+                        <p class="text-gray-600">Capturamos la esencia de tu producto o servicio con calidad profesional y un enfoque en la conversión.</p>
+                    </div>
+
+                    <!-- Tarjeta de Servicio 6: Posicionamiento Digital --><div class="p-8 bg-gray-50 rounded-2xl shadow-lg border-t-4 borde-rojo-cr hover:shadow-xl transition duration-300">
+                        <i data-lucide="target" class="w-10 h-10 texto-rojo-cr mb-4"></i>
+                        <h3 class="text-2xl font-bold mb-3 bg-negro-cr text-white p-1 rounded-md inline-block">Posicionamiento Digital</h3>
+                        <p class="text-gray-600">Estrategias de contenido y SEO para mejorar tu visibilidad en línea de forma orgánica y sostenible.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Propuesta de Valor (Tono Cercano y Criollo) --><section class="py-16 sm:py-24 bg-negro-cr text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="color-rojo-cr text-lg font-bold py-1 px-4 rounded-full mb-4 inline-block">¡Dale Pa' Allá! (Estilo Criollo)</span>
+                <h2 class="text-4xl sm:text-5xl font-extrabold mb-6">
+                    Dejamos la jerga confusa. Aquí te hablamos <span class="texto-rojo-cr">claro</span>.
+                </h2>
+                <p class="text-xl font-light mb-8">
+                    Somos profesionales sin rigidez. Si eres emprendedor o tienes una PYME, te damos la mano para que tu historia se cuente con impacto. Tu éxito es el de nosotros, ¡sin rodeos!
+                </p>
+                <div class="flex justify-center space-x-6">
+                    <div class="flex items-center space-x-2">
+                        <i data-lucide="check-circle" class="w-6 h-6 texto-rojo-cr fill-red-900/50"></i>
+                        <span>Enfoque en PYMES</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i data-lucide="check-circle" class="w-6 h-6 texto-rojo-cr fill-red-900/50"></i>
+                        <span>Tono Casual y Cercano</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <i data-lucide="check-circle" class="w-6 h-6 texto-rojo-cr fill-red-900/50"></i>
+                        <span>Reportes de Resultados Claros</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Sección de Testimonios (Social Proof) --><section class="py-16 sm:py-24">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-center mb-12 text-gray-800">
+                    Lo que Dicen Nuestros Clientes
+                </h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    
+                    <!-- Testimonio 1 (basado en 'genera resultados') --><div class="bg-white p-6 rounded-xl shadow-xl border-l-4 borde-rojo-cr">
+                        <i data-lucide="quote" class="w-8 h-8 texto-rojo-cr mb-4"></i>
+                        <p class="text-gray-700 italic mb-4">"En Cámara Roja se enfocan en la estrategia. Mis redes no solo se ven bonitas, ¡sino que por fin están generando clientes!"</p>
+                        <p class="font-bold text-gray-900">- María C., Dueña de Boutique (Sto. Dgo.)</p>
+                    </div>
+                    
+                    <!-- Testimonio 2 (basado en 'duplicó alcance con reels') --><div class="bg-white p-6 rounded-xl shadow-xl border-l-4 borde-rojo-cr">
+                        <i data-lucide="quote" class="w-8 h-8 texto-rojo-cr mb-4"></i>
+                        <p class="text-gray-700 italic mb-4">"El contenido que crean para Reels es un hit. Duplicamos nuestro alcance orgánico en el primer mes. ¡Totalmente recomendados!"</p>
+                        <p class="font-bold text-gray-900">- José A., Negocio de Gastronomía (Santiago)</p>
+                    </div>
+
+                    <!-- Testimonio 3 (basado en 'confianza e inspiración') --><div class="bg-white p-6 rounded-xl shadow-xl border-l-4 borde-rojo-cr">
+                        <i data-lucide="quote" class="w-8 h-8 texto-rojo-cr mb-4"></i>
+                        <p class="text-gray-700 italic mb-4">"Su trato es súper cercano. Me dan la confianza que necesitaba para delegar. ¡Me apasiona ver cómo crece mi marca!"</p>
+                        <p class="font-bold text-gray-900">- Laura P., Emprendedora de Moda (Bonao)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto y Formulario --><section id="contacto" class="py-16 sm:py-24 color-rojo-cr text-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl sm:text-5xl font-extrabold text-center mb-4">
+                    ¿Listo para que tu marca sea Protagonista?
+                </h2>
+                <p class="text-xl font-light text-center mb-12">
+                    Escríbenos para enviarte una propuesta personalizada sin compromiso.
+                </p>
+
+                <!-- NUEVO: Generador de Ideas de Contenido LLM --><div class="bg-gray-100 p-8 sm:p-12 rounded-2xl shadow-2xl mb-12 border-4 borde-rojo-cr">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6 flex items-center justify-center">
+                        Generador de Ideas de Contenido ✨
+                    </h3>
+                    <p class="text-gray-600 text-center mb-6">
+                        ¡Prueba la chispa de nuestra estrategia! Genera una idea de post para tu negocio y conoce la calidad de nuestro enfoque.
+                    </p>
+                    
+                    <div id="idea-generator-form" class="space-y-4">
+                        <div>
+                            <label for="nicho" class="block text-sm font-medium text-gray-700">1. ¿Cuál es tu nicho de negocio?</label>
+                            <input type="text" id="nicho" placeholder="Ej: Venta de postres veganos" required 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150 text-gray-800">
+                        </div>
+                        <div>
+                            <label for="objetivo" class="block text-sm font-medium text-gray-700">2. ¿Qué quieres lograr con el post?</label>
+                            <select id="objetivo" 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150 text-gray-800">
+                                <option value="generar engagement">Generar Engagement (interacción)</option>
+                                <option value="promocionar un producto nuevo">Promocionar un producto o servicio nuevo</option>
+                                <option value="educar a la audiencia">Educar a la audiencia sobre un tema</option>
+                                <option value="humanizar la marca">Humanizar la marca (Mostrar el equipo/proceso)</option>
+                            </select>
+                        </div>
+
+                        <button id="generate-button" class="w-full bg-negro-cr text-white font-bold py-3 px-4 rounded-xl shadow-lg hover:bg-gray-800 transition duration-300 transform hover:scale-[1.01]">
+                            Generar Idea ✨
+                        </button>
+                    </div>
+
+                    <div id="result-area" class="mt-6 hidden">
+                        <h4 class="text-lg font-bold text-gray-800 border-b border-red-300 pb-2 mb-3">Tu Idea de Contenido Generada:</h4>
+                        <div id="loading-spinner" class="hidden text-center text-gray-600 font-semibold">
+                            <i data-lucide="loader-2" class="w-6 h-6 animate-spin inline-block mr-2 texto-rojo-cr"></i> Generando estrategia...
+                        </div>
+                        <div id="content-result" class="space-y-3 text-gray-700">
+                            <!-- Results will be injected here --></div>
+                    </div>
+                </div>
+                <!-- FIN Generador de Ideas --><div class="bg-white p-8 sm:p-12 rounded-2xl shadow-2xl">
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <label for="nombre" class="block text-sm font-medium text-gray-700">Tu Nombre/Empresa</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej: Mi PYME Creativa" required 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700">Email de Contacto</label>
+                            <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150">
+                        </div>
+                        <div>
+                            <label for="servicio" class="block text-sm font-medium text-gray-700">Servicio de Interés</label>
+                            <select id="servicio" name="servicio" 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150">
+                                <option value="gestion">Gestión de Redes Sociales</option>
+                                <option value="ads">Campañas Publicitarias</option>
+                                <option value="branding">Branding e Identidad</option>
+                                <option value="foto">Fotografía Comercial</option>
+                                <option value="otro">Otro / Asesoría</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="mensaje" class="block text-sm font-medium text-gray-700">Cuéntanos sobre tu Proyecto</label>
+                            <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Qué objetivos tienes en mente?" required 
+                                class="mt-1 block w-full px-4 py-3 border border-gray-300 rounded-xl shadow-sm focus:ring-red-500 focus:border-red-500 transition duration-150"></textarea>
+                        </div>
+                        
+                        <!-- Botón de Envío --><button type="submit" class="w-full bg-negro-cr text-white font-bold py-3 px-4 rounded-xl shadow-lg hover:bg-gray-800 transition duration-300 transform hover:scale-[1.01]">
+                            Solicitar Propuesta Personalizada
+                        </button>
+                    </form>
+
+                    <!-- Mensaje de confirmación (oculto inicialmente) --><div id="success-message" class="hidden mt-6 p-4 bg-green-100 text-green-700 rounded-xl text-center font-semibold">
+                        ¡Mensaje enviado! Te contactaremos a la brevedad.
+                    </div>
+                </div>
+
+                <!-- Información de contacto extra --><div class="mt-10 text-center text-white">
+                    <p class="font-semibold mb-2">También puedes escribirnos directamente:</p>
+                    <p class="text-lg">
+                        <i data-lucide="mail" class="w-5 h-5 inline-block mr-2"></i>
+                        <a href="mailto:camararojaproductions.do@gmail.com" class="hover:underline">camararojaproductions.do@gmail.com</a>
+                    </p>
+                    <p class="text-lg mt-1">
+                        <i data-lucide="map-pin" class="w-5 h-5 inline-block mr-2"></i>
+                        Bonao, República Dominicana
+                    </p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer --><footer class="bg-negro-cr text-gray-400 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-4">
+                <!-- Se asume que 'camararoja.svg' está en la misma carpeta que 'index.html' -->
+                <img src="camararoja.svg" alt="Logo de Cámara Roja" class="h-8 w-auto">
+            </div>
+            <p class="text-sm">© 2024 Cámara Roja. Todos los derechos reservados.</p>
+            <p class="text-xs mt-1">"Tu historia merece ser contada con impacto."</p>
+            
+            <!-- Iconos de Redes Sociales (MOCK) --><div class="flex justify-center space-x-4 mt-4">
+                <a href="https://instagram.com/camararoja.do" target="_blank" class="hover:text-white transition duration-200" title="Instagram">
+                    <i data-lucide="instagram" class="w-6 h-6"></i>
+                </a>
+                <a href="#" target="_blank" class="hover:text-white transition duration-200" title="Facebook">
+                    <i data-lucide="facebook" class="w-6 h-6"></i>
+                </a>
+                <a href="#" target="_blank" class="hover:text-white transition duration-200" title="Pinterest">
+                    <i data-lucide="pinterest" class="w-6 h-6"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para inicializar Lucide Icons y manejar el formulario (simulado) --><script>
+        // Inicializa los iconos de Lucide
+        lucide.createIcons();
+
+        // ----------------------------------------------------
+        // 1. Lógica para el Formulario de Contacto (Simulado)
+        // ----------------------------------------------------
+        document.getElementById('contact-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Ocultar formulario y mostrar mensaje de éxito
+            document.getElementById('contact-form').classList.add('hidden');
+            document.getElementById('success-message').classList.remove('hidden');
+
+            console.log('Formulario enviado (simulado):', {
+                nombre: document.getElementById('nombre').value,
+                email: document.getElementById('email').value,
+                servicio: document.getElementById('servicio').value,
+                mensaje: document.getElementById('mensaje').value
+            });
+        });
+
+        // ----------------------------------------------------
+        // 2. Lógica para el Generador de Ideas (Gemini API)
+        // ----------------------------------------------------
+
+        // ** Importante: La clave API se maneja automáticamente en este entorno **
+        const apiKey = ""; 
+        const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+        
+        // System instruction for the Gemini Model, aligning with the "Cámara Roja" brand (casual, strategic, PYME-focused).
+        const systemPrompt = `Eres un Content Strategist principal de la agencia de marketing digital "Cámara Roja". Tu objetivo es generar ideas de contenido creativas, estratégicas y con un tono casual y cercano (pero profesional) para dueños de PYMES.
+
+La respuesta DEBE ser un objeto JSON con el siguiente esquema para asegurar la claridad y estructura. El texto debe sonar auténtico y con un estilo coloquial dominicano, si es posible, sin usar jerga confusa.
+
+{
+  "idea_principal": "Una frase corta y atractiva describiendo la idea.",
+  "formato_sugerido": "Carrusel educativo, Reel, Imagen de pregunta abierta, Testimonio gráfico, etc.",
+  "borrador_copy": "Un borrador de texto de la publicación, usando el tono cercano, directo y que genere acción (CTA).",
+  "hashtags": ["#marketingdigital", "#tuNicho", "#CámaraRoja"]
+}
+
+Genera solo el objeto JSON, sin preámbulos, y asegúrate de que el JSON sea válido.`;
+
+        const generateButton = document.getElementById('generate-button');
+        const nichoInput = document.getElementById('nicho');
+        const objetivoSelect = document.getElementById('objetivo');
+        const loadingSpinner = document.getElementById('loading-spinner');
+        const resultArea = document.getElementById('result-area');
+        const contentResult = document.getElementById('content-result');
+
+        generateButton.addEventListener('click', generateContentIdea);
+
+        /**
+         * Generates a content idea using the Gemini API based on user input.
+         */
+        async function generateContentIdea() {
+            const nicho = nichoInput.value.trim();
+            const objetivo = objetivoSelect.value;
+
+            if (!nicho) {
+                // Using a non-blocking UI alert instead of window.alert
+                resultArea.classList.remove('hidden');
+                loadingSpinner.classList.add('hidden');
+                contentResult.innerHTML = `
+                    <div class="p-4 bg-yellow-100 text-yellow-700 rounded-lg font-semibold">
+                        ⚠️ Por favor, ingresa tu nicho de negocio.
+                    </div>
+                `;
+                resultArea.scrollIntoView({ behavior: 'smooth' });
+                return;
+            }
+
+            resultArea.classList.remove('hidden');
+            contentResult.innerHTML = '';
+            loadingSpinner.classList.remove('hidden');
+            generateButton.disabled = true;
+
+            const userQuery = `Genera una idea de contenido para mi negocio que es un/una "${nicho}" con el objetivo de "${objetivo}".`;
+            
+            // Payload for structured JSON generation
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "idea_principal": { "type": "STRING" },
+                            "formato_sugerido": { "type": "STRING" },
+                            "borrador_copy": { "type": "STRING" },
+                            "hashtags": { "type": "ARRAY", "items": { "type": "STRING" } }
+                        },
+                        "propertyOrdering": ["idea_principal", "formato_sugerido", "borrador_copy", "hashtags"]
+                    }
+                }
+            };
+            
+            let resultJson = null;
+            let success = false;
+            let retries = 0;
+            const maxRetries = 5;
+
+            while (retries < maxRetries && !success) {
+                try {
+                    const response = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+
+                    const result = await response.json();
+                    
+                    const candidate = result.candidates?.[0];
+                    if (candidate && candidate.content?.parts?.[0]?.text) {
+                        const jsonText = candidate.content.parts[0].text;
+                        resultJson = JSON.parse(jsonText);
+                        success = true;
+                    } else {
+                        throw new Error("Respuesta del LLM vacía o inválida.");
+                    }
+
+                } catch (error) {
+                    console.error(`Intento ${retries + 1} fallido:`, error);
+                    retries++;
+                    if (retries < maxRetries) {
+                        const delay = Math.pow(2, retries) * 1000; // Exponential backoff
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                    }
+                }
+            }
+
+            loadingSpinner.classList.add('hidden');
+            generateButton.disabled = false;
+
+            if (resultJson && typeof resultJson.borrador_copy === 'string') {
+                contentResult.innerHTML = `
+                    <p><span class="font-semibold text-red-600">Idea Principal:</span> ${resultJson.idea_principal}</p>
+                    <p><span class="font-semibold text-red-600">Formato Sugerido:</span> ${resultJson.formato_sugerido}</p>
+                    <div class="p-4 mt-3 bg-red-50 rounded-lg border borde-rojo-cr">
+                        <p class="font-semibold text-red-800 mb-2">Borrador de Copy (Tono Cámara Roja):</p>
+                        <!-- Using whitespace-pre-wrap to respect line breaks in the generated copy --><p class="whitespace-pre-wrap text-gray-900">${resultJson.borrador_copy}</p>
+                    </div>
+                    <p class="mt-3"><span class="font-semibold text-red-600">Hashtags:</span> ${Array.isArray(resultJson.hashtags) ? resultJson.hashtags.join(', ') : 'N/A'}</p>
+                `;
+            } else {
+                contentResult.innerHTML = `
+                    <div class="p-4 mt-3 bg-red-100 text-red-700 rounded-lg font-semibold">
+                        ❌ Lo sentimos, no pudimos generar la idea de contenido en este momento. Inténtalo de nuevo o contáctanos directamente.
+                    </div>
+                `;
+            }
+
+            // Scroll to the result area
+            resultArea.scrollIntoView({ behavior: 'smooth' });
+        }
+
+    </script>
+</body>
+</html>
